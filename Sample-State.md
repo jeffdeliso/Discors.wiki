@@ -56,9 +56,9 @@
         createdAt: 2018-08-07 22:17:21.264413,
       }
     users: {
-      1: {
-        id: 1,
-        username: "user1",
+      3: {
+        id: 3,
+        username: "user3",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
       },
       2: {
@@ -76,8 +76,8 @@
     serverForm: ["Server name cannot be blank"],
   },
   session: { currentUser: {
-        id: 2,
-        username: "user2",
+        id: 1,
+        username: "user1",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         serverIds: [1, 3],
         dmChannelIds: [4, 6]
