@@ -8,7 +8,6 @@
 | `email`           | string    | not null, indexed, unique   |         
 | `password_digest` | string    | not null                    |
 | `session_token`   | string    | not null, indexed, unique   |
-| `online_status`   | string    | not null, default: 'online' |
 | `image_url`       | string    | not null, default           |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
