@@ -84,6 +84,8 @@
     login: ["Incorrect username/password combination"],
     serverForm: ["Server name cannot be blank"],
   },
-  session: { currentUserId: 2 }
+  session: { 
+    currentUserId: 2 
+  }
 }
 ```
