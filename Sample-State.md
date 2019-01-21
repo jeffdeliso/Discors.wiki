@@ -40,6 +40,11 @@
         name: "Don not do this",
         serverId: 1
       }
+      3: {
+        id: 3,
+        name: "DM Channel",
+        serverId: null
+      }
     messages: {
       1: {
         id: 1,
