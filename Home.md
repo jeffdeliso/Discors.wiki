@@ -1,7 +1,8 @@
 Welcome to the Discors wiki!
-[Discor Live](https://discors.herokuapp.com/)
 
 # **Discors Design Documents**
+[Discor Live](https://discors.herokuapp.com/)
+
 + [Backend Routes](https://github.com/jeffdeliso/Discors/wiki/Backend-Routes)
 + [Database Schema](https://github.com/jeffdeliso/Discors/wiki/Database-Schema)
 + [Frontend Routes](https://github.com/jeffdeliso/Discors/wiki/Frontend-Routes)
