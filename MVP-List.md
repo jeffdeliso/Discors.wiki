@@ -14,7 +14,7 @@ Discors, a Discord clone, is a freeware VoIP application and digital distributio
   + Servers have a unique name
 
 ### 4. Channels within servers
-  + Only the admin can create channels within servers grouped by topic
+  + Users can create channels. Only admin can delete channels.
 
 ### 5. Live Chat
   + Users can post messages to channels in their servers
