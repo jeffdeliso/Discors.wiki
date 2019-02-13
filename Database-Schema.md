@@ -7,18 +7,26 @@
 | `username`        | string    | not null, indexed, unique   |
 | `email`           | string    | not null, indexed, unique   |         
 | `password_digest` | string    | not null                    |
-| `session_token`   | string    | not null, indexed, unique   |
-| `image_url`       | string    | not null, randomly assign   |
+| `image_url`       | string    | not null                    |
 | `created_at`      | datetime  | not null                    |
 | `updated_at`      | datetime  | not null                    |
-   
+
+## `sessions`
+| column name       | data type | details                     |
+|:------------------|:---------:|:----------------------------|
+| `id`              | integer   | not null, primary key       |
+| `user_id`         | string    | not null, indexed           |
+| `session_token`   | string    | not null, indexed, unique   |         
+| `user_agent`      | string    | not null, indexed           |
+| `created_at`      | datetime  | not null                    |
+| `updated_at`      | datetime  | not null                    |
+
 ## `servers`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null, indexed, unique      |
 | `admin_id`           | integer   | not null, indexed, foreign key |
-| `image_url` (maybe)  | string    | not null, default              |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
@@ -52,7 +60,17 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `friend_id`       | integer   | not null, indexed, foreign key |
-| `status` (maybe)  | string    | not null, default: 'pending'   |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `[:user_id, :friend_id], unique: true`
+
+## `friend_requests`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `friend_id`       | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
