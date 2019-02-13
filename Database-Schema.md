@@ -32,6 +32,17 @@
 
 + `admin_id` references `users`
   
+## `audio_channels`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `server_id`       | integer   | indexed, foreign key           |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `[:name, server_id], unique: true`
+
 ## `channels`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
