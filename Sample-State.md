@@ -45,21 +45,32 @@
         name: "DM Channel",
         serverId: null
       }
-    messages: {
+    }
+    voiceChannels: {
       1: {
         id: 1,
-        body: "body1",
-        authorId: 1,
-        channelId: 1,
-        createdAt: 2018-08-07 22:17:21.264413,
+        name: "Dog chat",
+        serverId: 1
       },
       2: {
         id: 2,
-        body: "body2",
-        authorId: 2,
-        channelId: 1,
-        createdAt: 2018-08-07 22:17:21.264413,
+        name: "Don not do this",
+        serverId: 1
       }
+      3: {
+        id: 3,
+        name: "DM Channel",
+        serverId: null
+      }
+    },
+    friends: [1, 2, 3],
+    friendRequests: {
+      8: {
+        id: 8,
+        friend_id: 55,
+        user_id: 2
+      }
+    },
     users: {
       3: {
         id: 3,
@@ -77,12 +88,22 @@
       }
     }
   },
+  notifications: {
+    dm: {
+      28: {
+        channelId: 28
+        authorId: 59
+        count: 2
+      }
+    }
+  },
   ui: {
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    serverForm: ["Server name cannot be blank"],
+    session: ["Incorrect username/password combination"],
+    server: ["Server name cannot be blank"],
+    channel: ["Channel name cannot be blank"],
   },
   session: { 
     currentUserId: 2 
