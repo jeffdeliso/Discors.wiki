@@ -10,9 +10,11 @@
 + `GET /api/users` - returns the user information of server members
 + `GET /api/users/:id` - returns the user information of one user
 + `POST /api/users` - sign up
++ `PATCH /api/users` - updates current user
++ `GET /api/users/data` - returns all the current users data
 
 ### `session`
-+ `POST /api/session` - log in (also returns users servers and friends)
++ `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
 ### `server memberships`
@@ -22,28 +24,35 @@
 
 ### `servers`
 + `GET /api/servers` - returns a users servers (may not need)
-+ `GET /api/servers/:id` - returns more detailed information on the currently selected server
++ `GET /api/servers/:id` - returns one server
 + `POST /api/servers` - creates a server
-+ `PATCH /api/servers/:id` - edits a server
-+ `DELETE /api/servers/:id` - removes a server
++ `DELETE /api/servers/:id` - removes a server or unsubscribes a user from a server
++ `POST /api/servers/join` - joins a server
++ `GET /api/servers/:id/members` - returns a servers members
 
 ### `channels`
 + `GET /api/channels` - returns a servers channels
-+ `GET /api/channels/:id` - returns a channels messages
++ `GET /api/channels/:id` - returns a channel
 + `POST /api/channels` - creates a channel
-+ `PATCH /api/channels/:id` - edits a channel
 + `DELETE /api/channels/:id` - removes a channel
 
-### `messages`
-* `GET /api/channels/:id/messages` - returns a channels messages (may not need)
-* `POST /api/channels/:id/messages` - creates a new message in the channel by the current user (may not need)
+### `audio_channels`
++ `GET /api/audio_channels` - returns a servers audio channels
++ `GET /api/audio_channels/:id` - returns a audio channel
++ `POST /api/audio_channels` - creates a audio channel
++ `DELETE /api/audio_channels/:id` - removes a audio channel
 
-### `friendships`
-* `GET /api/friendships` - gets the current user's friends (may not need)
-* `POST /api/friendships` - adds a friendship
-* `DELETE /api/friendships/:id` - deletes a friendship
+### `friend_requests`
+* `GET /api/friend_requests` - gets the current user's friend requests
+* `DELETE /api/friend_requests/:id` - deletes a friend requests
+* `POST /api/friend_requests` - creates a friend request
+* `PATCH /api/friend_requests/:id` - accepts a friend requests
+
+### `friends`
+* `GET /api/friends` - gets the current user's friends
+* `DELETE /api/friends/:id` - deletes a friendship
 
 ### `dm_channel_memberships`
-* `GET /api/dm_channel_membership` - gets the current user's direct messaging rooms (may not need)
+* `GET /api/dm_channel_membership` - gets the current user's direct messaging rooms
 * `POST /api/dm_channel_membership` - creates a new dm_room_membership
 * `DELETE /api/dm_channel_membership/:id` - deletes a dm_room_membership
