@@ -6,64 +6,49 @@
     servers: {
       1: {
         id: 1,
-        name: "Dogs",
+        name: "westeros",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         adminId: 1,
-        channelIds: [1, 2],
-        memberIds: [1, 2],
+        rootChannel: 1
       },
       2: {
         id: 2,
-        name: "Cats",
+        name: "stark",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         adminId: 2,
-        channelIds: [3, 4],
-        memberIds: [1, 2],
-      },
-      3: {
-        id: 3,
-        name: "Cat-Dogs",
-        imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
-        adminId: 2,
-        channelIds: [5, 6]
-        memberIds: [1, 2],
+        rootChannel: 2
       },
     },
     channels: {
       1: {
         id: 1,
-        name: "Dog chat",
+        name: "general",
         serverId: 1
       },
       2: {
         id: 2,
-        name: "Don not do this",
-        serverId: 1
-      }
-      3: {
-        id: 3,
-        name: "DM Channel",
-        serverId: null
-      }
-    }
-    voiceChannels: {
-      1: {
-        id: 1,
-        name: "Dog chat",
-        serverId: 1
+        name: "general",
+        serverId: 2
       },
-      2: {
-        id: 2,
-        name: "Don not do this",
-        serverId: 1
-      }
       3: {
         id: 3,
-        name: "DM Channel",
+        name: "1-2",
         serverId: null
       }
     },
-    friends: [1, 2, 3],
+    voiceChannels: {
+      1: {
+        id: 1,
+        name: "General",
+        serverId: 1
+      },
+      2: {
+        id: 2,
+        name: "General",
+        serverId: 2
+      }
+    },
+    friends: [3, 4],
     friendRequests: {
       8: {
         id: 8,
@@ -75,16 +60,18 @@
       3: {
         id: 3,
         username: "user3",
+        email: "user3@gmail.com",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
-        serverIds: [1, 3],
-        dmChannelIds: [4, 6]
+        servers: [1, 2],
+        online: false
       },
       2: {
         id: 2,
         username: "user2",
+        email: "user2@gmail.com",
         imageUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg",
         serverIds: [1, 3],
-        dmChannelIds: [4, 6]
+        online: true
       }
     }
   },
@@ -106,7 +93,7 @@
     channel: ["Channel name cannot be blank"],
   },
   session: { 
-    currentUserId: 2 
+    id: 2 
   }
 }
 ```
