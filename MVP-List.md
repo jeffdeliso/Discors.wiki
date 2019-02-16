@@ -24,3 +24,12 @@ Discors, a Discord clone, is a freeware VoIP application and digital distributio
   + Users can privately message other users via private servers
 
 ### 7. Production README
+
+### BONUS
+  + Voice channels
+  + Custom user avatars and server icons
+  + Message notifications
+  + Online status
+  + Friends and friend request
+  + Links and embedded video
+  + Create a bot
