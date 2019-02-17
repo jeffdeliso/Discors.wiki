@@ -21,6 +21,7 @@
 * `DELETE /api/server_memberships/:id` - leave a server
 
 ### `servers`
++ `GET /api/servers` - returns all the servers
 + `POST /api/servers` - creates a server
 + `DELETE /api/servers/:id` - removes a server or unsubscribes a user from a server
 + `POST /api/servers/join` - joins a server
